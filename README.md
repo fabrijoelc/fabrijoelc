@@ -30,8 +30,7 @@ Actualmente dando forma al ecosistema de **WAN Perfumería** 🧴
 | Proyecto | En qué consiste | Estado |
 | :--- | :--- | :---: |
 | 🧴 **[WAN Perfumería](https://www.wanperfumeria.com)** | Catálogo de fragancias y compra por WhatsApp. | 🟢 En evolución |
-| 📦 **WAN Control** | Gestión de inventario, pedidos, caja y clientes. | 🛠️ En desarrollo |
-| 🧾 **[Planillas Mercedarias](https://github.com/fabrijoelc/planillas-mercedarias)** | Planilla mensual, gratificaciones, CTS y boletas en PDF. [Ver demo](https://fabrijoelc.github.io/planillas-mercedarias/) | 🚀 Desplegado, en pruebas |
+| 🧾 **[Planillas Mercedarias](https://fabrijoelc.github.io/planillas-mercedarias/)** | Planilla mensual, gratificaciones, CTS y boletas en PDF. [Ver repositorio](https://github.com/fabrijoelc/planillas-mercedarias) | 🚀 Desplegado, en pruebas |
 
 📚 **[Mis proyectos de Java Full Stack · Código/Tecsup](https://github.com/fabrijoelc/java-fullstack-codigo-tecsup)**
 
